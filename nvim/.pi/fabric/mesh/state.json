@@ -6,42 +6,15 @@
       "key": "topology/peer-seq/3",
       "value": {
         "format": 1,
-        "next": 4
+        "next": 5
       },
-      "version": 7,
-      "updatedAt": 1794107056181,
+      "version": 8,
+      "updatedAt": 1794400977491,
       "updatedBy": {
-        "id": "session:01a1b91c-b017-7747-b51a-6cdf92637187",
+        "id": "session:01a1caa1-9a6e-71e9-b7a8-99f49ae8c259",
         "name": "main",
         "kind": "main",
-        "sessionId": "01a1b91c-b017-7747-b51a-6cdf92637187"
-      }
-    },
-    "topology/tombstones/64904d4ee8a3747cbed039600dc8b9585f42b3548a7209688a565d07733885b3": {
-      "key": "topology/tombstones/64904d4ee8a3747cbed039600dc8b9585f42b3548a7209688a565d07733885b3",
-      "value": {
-        "format": 1,
-        "id": "session:01a1a166-5775-7046-94af-b4bbfd178948",
-        "kind": "root",
-        "rootId": "session:01a1a166-5775-7046-94af-b4bbfd178948",
-        "ownerHostId": "session:01a1a166-5775-7046-94af-b4bbfd178948",
-        "ownerIdentityId": "session:01a1a166-5775-7046-94af-b4bbfd178948",
-        "ownerIncarnation": "59c7cfde-ff28-46d0-8c3e-7e837d5bb51b",
-        "name": "main",
-        "label": "NVI-1",
-        "cwd": "/Users/nick/.config/nvim",
-        "sessionId": "01a1a166-5775-7046-94af-b4bbfd178948",
-        "status": "stopped",
-        "startedAt": 1793709257936,
-        "lastSeenAt": 1793709483721
-      },
-      "version": 227,
-      "updatedAt": 1793709483722,
-      "updatedBy": {
-        "id": "session:01a1a166-5775-7046-94af-b4bbfd178948",
-        "name": "main",
-        "kind": "main",
-        "sessionId": "01a1a166-5775-7046-94af-b4bbfd178948"
+        "sessionId": "01a1caa1-9a6e-71e9-b7a8-99f49ae8c259"
       }
     },
     "topology/tombstones/7b75dd17842ac91972c4f7e68919f8eb55a0242997d790089e87d6fc728ab7d9": {
@@ -124,15 +97,42 @@
         "kind": "main",
         "sessionId": "01a1b91c-b017-7747-b51a-6cdf92637187"
       }
+    },
+    "topology/tombstones/6de5d21f8a4a251981dfb7be15c3d49bbd0c56a740bd71c6ab67132586ce51f7": {
+      "key": "topology/tombstones/6de5d21f8a4a251981dfb7be15c3d49bbd0c56a740bd71c6ab67132586ce51f7",
+      "value": {
+        "format": 1,
+        "id": "session:01a1caa1-9a6e-71e9-b7a8-99f49ae8c259",
+        "kind": "root",
+        "rootId": "session:01a1caa1-9a6e-71e9-b7a8-99f49ae8c259",
+        "ownerHostId": "session:01a1caa1-9a6e-71e9-b7a8-99f49ae8c259",
+        "ownerIdentityId": "session:01a1caa1-9a6e-71e9-b7a8-99f49ae8c259",
+        "ownerIncarnation": "9a35905a-7fb1-4922-99e0-fc17f8765e36",
+        "name": "main",
+        "label": "NVI-5",
+        "cwd": "/Users/nick/.config/nvim",
+        "sessionId": "01a1caa1-9a6e-71e9-b7a8-99f49ae8c259",
+        "status": "stopped",
+        "startedAt": 1794400977458,
+        "lastSeenAt": 1794486050855
+      },
+      "version": 11196,
+      "updatedAt": 1794486050856,
+      "updatedBy": {
+        "id": "session:01a1caa1-9a6e-71e9-b7a8-99f49ae8c259",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a1caa1-9a6e-71e9-b7a8-99f49ae8c259"
+      }
     }
   },
-  "highWater": 3634,
+  "highWater": 11199,
   "versions": {
     "sessions/01a1a166-5775-7046-94af-b4bbfd178948": 75,
     "topology/participants/64904d4ee8a3747cbed039600dc8b9585f42b3548a7209688a565d07733885b3": 77,
     "topology/hosts/64904d4ee8a3747cbed039600dc8b9585f42b3548a7209688a565d07733885b3": 78,
-    "topology/peer-seq/3": 7,
-    "topology/tombstones/64904d4ee8a3747cbed039600dc8b9585f42b3548a7209688a565d07733885b3": 227,
+    "topology/peer-seq/3": 8,
+    "topology/tombstones/64904d4ee8a3747cbed039600dc8b9585f42b3548a7209688a565d07733885b3": 228,
     "sessions/01a1b5a1-d6ea-74c2-8314-76c3353ca19d": 1045,
     "topology/participants/7b75dd17842ac91972c4f7e68919f8eb55a0242997d790089e87d6fc728ab7d9": 1047,
     "topology/hosts/7b75dd17842ac91972c4f7e68919f8eb55a0242997d790089e87d6fc728ab7d9": 1048,
@@ -144,7 +144,11 @@
     "sessions/01a1b91c-b017-7747-b51a-6cdf92637187": 3392,
     "topology/participants/6b7ecef519bccc0736650d2f6bf5467b0e900076db98f2dea012d5531f29f506": 3394,
     "topology/hosts/6b7ecef519bccc0736650d2f6bf5467b0e900076db98f2dea012d5531f29f506": 3395,
-    "topology/tombstones/6b7ecef519bccc0736650d2f6bf5467b0e900076db98f2dea012d5531f29f506": 3632
+    "topology/tombstones/6b7ecef519bccc0736650d2f6bf5467b0e900076db98f2dea012d5531f29f506": 3632,
+    "sessions/01a1caa1-9a6e-71e9-b7a8-99f49ae8c259": 6154,
+    "topology/participants/6de5d21f8a4a251981dfb7be15c3d49bbd0c56a740bd71c6ab67132586ce51f7": 6156,
+    "topology/hosts/6de5d21f8a4a251981dfb7be15c3d49bbd0c56a740bd71c6ab67132586ce51f7": 6157,
+    "topology/tombstones/6de5d21f8a4a251981dfb7be15c3d49bbd0c56a740bd71c6ab67132586ce51f7": 11196
   },
   "tombstoneOrder": [
     "sessions/01a1a166-5775-7046-94af-b4bbfd178948",
@@ -158,6 +162,10 @@
     "topology/hosts/fb0fe39b8f748bd1c8079368fb049f363caad659c419ce682cd3b2dd69288f61",
     "sessions/01a1b91c-b017-7747-b51a-6cdf92637187",
     "topology/participants/6b7ecef519bccc0736650d2f6bf5467b0e900076db98f2dea012d5531f29f506",
-    "topology/hosts/6b7ecef519bccc0736650d2f6bf5467b0e900076db98f2dea012d5531f29f506"
+    "topology/hosts/6b7ecef519bccc0736650d2f6bf5467b0e900076db98f2dea012d5531f29f506",
+    "sessions/01a1caa1-9a6e-71e9-b7a8-99f49ae8c259",
+    "topology/tombstones/64904d4ee8a3747cbed039600dc8b9585f42b3548a7209688a565d07733885b3",
+    "topology/participants/6de5d21f8a4a251981dfb7be15c3d49bbd0c56a740bd71c6ab67132586ce51f7",
+    "topology/hosts/6de5d21f8a4a251981dfb7be15c3d49bbd0c56a740bd71c6ab67132586ce51f7"
   ]
 }

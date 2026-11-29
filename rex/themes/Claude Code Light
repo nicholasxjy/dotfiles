@@ -1,0 +1,26 @@
+# Claude Code-inspired palette for Rex (Ghostty format).
+# Orange and bright colors are deepened for contrast on the warm light surface.
+
+palette = 0=#262624
+palette = 1=#ab2b3f
+palette = 2=#2c7a39
+palette = 3=#946a1d
+palette = 4=#515fe0
+palette = 5=#8700ff
+palette = 6=#006666
+palette = 7=#73716a
+palette = 8=#666666
+palette = 9=#a84e32
+palette = 10=#267238
+palette = 11=#8c6418
+palette = 12=#4352cf
+palette = 13=#7134c9
+palette = 14=#00615f
+palette = 15=#66635c
+background = faf9f5
+foreground = 262624
+cursor-color = a84e32
+cursor-text = faf9f5
+selection-background = e8dfd3
+selection-foreground = 262624
+split-divider-color = c9c5ba

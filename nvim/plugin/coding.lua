@@ -309,6 +309,8 @@ vim.g.matchup_treesitter_stopline = 300
 vim.g.matchup_treesitter_enable_quotes = true
 vim.g.matchup_treesitter_include_match_words = true
 vim.g.matchup_treesitter_disable_virtual_text = true
+-- Matchup sources only matchparen.vim before clearing the built-in autocmds.
+vim.cmd.runtime("plugin/matchparen.lua")
 loader.packadd("vim-matchup")
 
 local function setup_coding_tools()

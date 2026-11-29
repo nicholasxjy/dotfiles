@@ -97,7 +97,7 @@ vim.ui.select = ui_select
 vim.ui.input = ui_input
 
 -- Eager: Theme, icons, and notifications feed the initial screen and popups
-theme.load("mini-hues")
+theme.load("minisummer")
 
 loader.packadd("mini.icons", "mini.notify")
 
@@ -213,11 +213,7 @@ local function setup_screenkey()
       focusable = false,
       noautocmd = true,
     },
-    hl_groups = {
-      ["screenkey.hl.key"] = { link = "Type" },
-      ["screenkey.hl.map"] = { link = "Keyword" },
-      ["screenkey.hl.sep"] = { link = "Normal" },
-    },
+    hl_groups = theme.screenkey_highlights,
   })
 end
 
@@ -359,9 +355,6 @@ loader.on_very_lazy("ui-chrome", function()
       end,
     },
   })
-
-  -- A default link survives colorscheme resets and allows custom overrides.
-  vim.api.nvim_set_hl(0, "CursorLineIndent", { link = "Visual", default = true })
 
   local cursorline_indent_ns = vim.api.nvim_create_namespace("sjvim_cursorline_indent")
   local indent_by_window = {}

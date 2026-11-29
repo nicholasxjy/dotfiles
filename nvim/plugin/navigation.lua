@@ -58,15 +58,6 @@ loader.on_very_lazy("navigation", function()
         end
       end)
     end)
-
-    local hl = vim.api.nvim_set_hl
-    hl(0, "MultiCursorCursor", { reverse = true })
-    hl(0, "MultiCursorVisual", { link = "Visual" })
-    hl(0, "MultiCursorSign", { link = "SignColumn" })
-    hl(0, "MultiCursorMatchPreview", { link = "IncSearch" })
-    hl(0, "MultiCursorDisabledCursor", { reverse = true })
-    hl(0, "MultiCursorDisabledVisual", { link = "Visual" })
-    hl(0, "MultiCursorDisabledSign", { link = "SignColumn" })
   end
 
   local function action(method, ...)

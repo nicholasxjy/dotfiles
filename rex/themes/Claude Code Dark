@@ -1,0 +1,26 @@
+# Claude Code-inspired palette for Rex (Ghostty format).
+# Semantic colors follow Claude Code; warm surfaces are adapted for Rex.
+
+palette = 0=#1b1b19
+palette = 1=#ff6b80
+palette = 2=#4eba65
+palette = 3=#ffc107
+palette = 4=#b1b9f9
+palette = 5=#af87ff
+palette = 6=#509e94
+palette = 7=#b7b5ac
+palette = 8=#999999
+palette = 9=#d77757
+palette = 10=#69db7c
+palette = 11=#ffd75f
+palette = 12=#c4cbff
+palette = 13=#c4a7ff
+palette = 14=#70b5ab
+palette = 15=#faf9f5
+background = 262624
+foreground = faf9f5
+cursor-color = d77757
+cursor-text = 262624
+selection-background = 3d3933
+selection-foreground = faf9f5
+split-divider-color = 504d46
