@@ -1,0 +1,10 @@
+{
+  "layout": "side",
+  "size": 8,
+  "emotes": [
+    {
+      "model": "*",
+      "emote-set": "lebang"
+    }
+  ]
+}

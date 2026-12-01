@@ -1,6 +1,6 @@
 {
   "defaultThinkingLevel": "xhigh",
-  "defaultModel": "codex/gpt-6.1-sol",
+  "defaultModel": "codex/gpt-6.2-astra",
   "defaultProvider": "magpie",
   "defaultTools": [
     "+codemode",
@@ -8,39 +8,29 @@
     "+find",
     "+ls"
   ],
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.7.0",
   "packages": [
-    "npm:pi-goal-x",
-    "npm:pi-web-access",
-    "npm:@juicesharp/rpiv-ask-user-question",
-    "npm:@monotykamary/pi-tps",
-    "npm:pi-next-prompt",
-    "npm:pi-away",
-    "npm:pi-heads-up",
-    "git:github.com/DietrichGebert/ponytail",
-    "git:https://github.com/nicholasxjy/pi-cc-tools.git",
-    "npm:pi-background",
-    "npm:pi-context-view",
+    "git:https://github.com/nicholasxjy/pi-cc-tools",
+    "git:https://github.com/nicholasxjy/pi-emphasis",
     "npm:pi-powerline-footer",
     "git:https://github.com/nicholasxjy/pi-emote.git",
-    "npm:pi-fabric"
+    "npm:pi-goal-x",
+    "npm:pi-web-access",
+    "npm:pi-context-view",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@monotykamary/pi-tps",
+    "npm:@tintinweb/pi-subagents",
+    "npm:pi-background",
+    "git:https://github.com/nicholasxjy/pi-nexp.git",
+    "git:https://github.com/nicholasxjy/pi-heads-up.git",
+    "git:https://github.com/nicholasxjy/pi-caller.git",
+    "git:https://github.com/nicholasxjy/pi-tt"
   ],
-  "showCacheMissNotices": true,
   "editorPaddingX": 0,
   "showHardwareCursor": true,
-  "theme": "system",
+  "theme": "vscode-light",
   "compaction": {
     "enabled": true
-  },
-  "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
-    "{\"source\":\"git:https://github.com/nicholasxjy/pi-cc-tools.git\",\"scope\":\"user\"}": "1.0.112",
-    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.25.0",
-    "{\"source\":\"npm:pi-memory\",\"scope\":\"user\"}": "0.4.2",
-    "{\"source\":\"npm:pi-better\",\"scope\":\"user\"}": "0.2.0",
-    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.8.4",
-    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0",
-    "{\"source\":\"git:https://github.com/nicholasxjy/pi-emote.git\",\"scope\":\"user\"}": "0.3.0"
   },
   "outputPad": 0,
   "showLastPrompt": true,
@@ -76,5 +66,22 @@
       }
     ]
   },
-  "terminalThemePrevious": "dark"
+  "hideThinkingBlock": true,
+  "terminalThemePrevious": "vscode-dark",
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  },
+  "themeAdaptive": false,
+  "extensionChangelogVersions": {
+    "{\"source\":\"git:https://github.com/nicholasxjy/pi-cc-tools\",\"scope\":\"user\"}": "1.0.114",
+    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0",
+    "{\"source\":\"git:https://github.com/nicholasxjy/pi-emote.git\",\"scope\":\"user\"}": "0.3.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.9.0",
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3",
+    "{\"source\":\"git:https://github.com/nicholasxjy/pi-tt\",\"scope\":\"user\"}": "0.1.0"
+  }
 }
